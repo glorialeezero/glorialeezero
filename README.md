@@ -1,16 +1,23 @@
-## Hi there 👋
+<!-- profile:generated -->
+# Hi, I'm glorialeezero
 
-<!--
-**glorialeezero/glorialeezero** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Working on Python projects and keeping notes in the open.
 
-Here are some ideas to get you started:
+### Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://skillicons.dev/icons?i=python" />
+
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) 
+
+### Projects
+
+| Repository | Description | Language |
+|---|---|---|
+| [QTesting](https://github.com/glorialeezero/QTesting) | Notes collected while building things. | Python |
+
+<img src="https://github-readme-stats.vercel.app/api?username=glorialeezero&show_icons=true&hide_title=true&theme=github_dark" height="150" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=glorialeezero&theme=github_dark" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=glorialeezero&theme=github_dark&hide_border=true" />
+
